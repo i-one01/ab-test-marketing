@@ -1,4 +1,4 @@
-# A/B-тест маркетинговой кампании (solo project)
+# A/B-тест маркетинговой кампани
 
 Учебный проект: полный цикл анализа A/B-теста от сырых данных до выводов.
 SQL (DB Browser for SQLite) для подготовки и разведки данных, Python для статистических тестов.
@@ -36,7 +36,7 @@ ab-test-marketing/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── data/            сюда положить ab_test.db (в git не попадает)
+├── data/            сюда положить ab_test.db
 ├── sql/
 │   ├── 01_data_prep.sql
 │   ├── 02_exploration.sql
